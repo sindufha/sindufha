@@ -1,3 +1,5 @@
 Just another average guy on the internet, enjoying the future.
 
 I'm doing some pc to android recomp.
+
+https://github-readme-stats.vercel.app/api?username=sindufha&theme=transparent&hide_border=false&include_all_commits=true&count_private=true
